@@ -83,6 +83,71 @@ td.n{font-weight:800;color:var(--brand);white-space:nowrap;width:1%}
 footer{border-top:1px solid var(--rule);margin-top:34px;padding:18px 0 40px;text-align:center;
   font-size:13.5px;color:var(--muted)}
 footer a{color:var(--brand)}
+
+/* ===== tương tác ===== */
+.prog{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:14px 16px 12px;margin:20px 0 22px}
+.pt{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;margin-bottom:9px}
+.pt b{color:var(--brand);text-transform:uppercase;letter-spacing:.06em;font-size:12.5px}
+.pt span{font-weight:700;font-variant-numeric:tabular-nums}
+.pbar{height:9px;border-radius:99px;background:var(--rule);overflow:hidden}
+.pbar i{display:block;height:100%;width:0;border-radius:99px;
+  background:linear-gradient(90deg,#A81622,#E0B13C);transition:width .35s ease}
+.pact{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.btn{font:inherit;font-size:13.5px;font-weight:700;padding:8px 14px;border-radius:999px;cursor:pointer;
+  border:1.5px solid var(--brand);background:var(--brand-soft);color:var(--brand)}
+.btn.solid{background:var(--brand);color:#fff}
+.btn.ghost{border-color:var(--rule);background:transparent;color:var(--muted)}
+.btn:active{transform:translateY(1px)}
+.pnote{font-size:12.5px;color:var(--muted);margin:11px 0 0;line-height:1.5}
+
+.acc{border:1px solid var(--rule);border-radius:14px;background:var(--surface);margin:0 0 10px;overflow:hidden}
+.acc.open{border-color:var(--brand);box-shadow:0 10px 26px -20px rgba(168,22,34,.8)}
+.acc h2.acc-h{margin:0;padding:0;border:0;text-transform:none}
+.acc-b{display:flex;align-items:center;gap:12px;width:100%;text-align:left;font:inherit;cursor:pointer;
+  background:transparent;border:0;padding:15px 16px;color:var(--ink)}
+.acc-b .rn{flex:0 0 auto;min-width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;font-size:13px;padding:0 7px}
+.acc.ok .acc-b .rn{background:var(--brand);color:#fff}
+.acc-b .tt{flex:1;font-size:15.5px;font-weight:700;line-height:1.38}
+.acc-b .chev{flex:0 0 auto;width:11px;height:11px;border-right:2.5px solid var(--muted);
+  border-bottom:2.5px solid var(--muted);transform:rotate(45deg) translate(-2px,-2px);transition:transform .25s}
+.acc.open .acc-b .chev{transform:rotate(-135deg) translate(-2px,-2px)}
+.acc-p{padding:2px 16px 16px;border-top:1px solid var(--rule)}
+.acc-p>h2{display:none}
+label.done{display:flex;align-items:center;gap:9px;margin-top:16px;padding:10px 12px;border-radius:10px;
+  background:var(--gold-soft);border:1px solid var(--gold);font-size:14px;font-weight:700;color:var(--gold);cursor:pointer}
+label.done input{width:17px;height:17px;accent-color:#A81622;flex:0 0 auto}
+
+#quiz{margin-top:34px;border-top:3px solid var(--brand);padding-top:6px}
+#quiz h2.qh{border-bottom:0;margin-bottom:4px}
+.qsub{font-size:14.5px;color:var(--muted)}
+.qc{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:15px 16px;margin:0 0 11px}
+.qc .qn{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--brand);text-transform:uppercase}
+.qc .qq{font-size:15.5px;font-weight:700;margin:6px 0 11px;line-height:1.45}
+.qc label{display:flex;gap:10px;align-items:flex-start;padding:9px 11px;border:1.5px solid var(--rule);
+  border-radius:10px;margin-bottom:7px;font-size:14.5px;cursor:pointer;line-height:1.45}
+.qc label:last-of-type{margin-bottom:0}
+.qc input{margin-top:3px;accent-color:#A81622;flex:0 0 auto}
+.qc label.right{border-color:#1E7B46;background:rgba(30,123,70,.09)}
+.qc label.wrong{border-color:var(--brand);background:var(--brand-soft)}
+.qex{margin-top:11px;font-size:14px;line-height:1.55;padding:10px 12px;border-radius:10px;
+  background:var(--gold-soft);border:1px solid var(--gold);color:var(--ink)}
+.qex b{color:var(--gold)}
+.qfoot{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+#qres{margin-top:16px;border-radius:14px;padding:16px 18px;text-align:center;
+  background:var(--surface);border:2px solid var(--rule)}
+#qres .sc{font-size:34px;font-weight:800;line-height:1.1}
+#qres .vd{font-size:15px;font-weight:700;margin-top:6px}
+#qres.pass{border-color:#1E7B46}#qres.pass .sc{color:#1E7B46}
+#qres.fail{border-color:var(--brand)}#qres.fail .sc{color:var(--brand)}
+
+@media print{
+  .prog,.qfoot,label.done{display:none!important}
+  .acc-p{display:block!important}
+  .acc-p[hidden]{display:block!important}
+  .acc{break-inside:avoid}
+}
+
 </style>
 </head>
 <body>
@@ -101,15 +166,33 @@ footer a{color:var(--brand)}
   <p><b>Phương châm:</b> <i>“Nắm từng địa bàn – rà từng trường hợp – hỗ trợ từng người dân”.</i></p>
 </div>
 
-<h2>I. Mục đích, yêu cầu</h2>
+
+<div class="prog" id="prog">
+  <div class="pt"><b>Tiến độ quán triệt</b><span id="pnum">0/10 mục</span></div>
+  <div class="pbar"><i id="pfill"></i></div>
+  <div class="pact">
+    <button type="button" id="openAll" class="btn">Mở tất cả</button>
+    <button type="button" id="shutAll" class="btn">Thu gọn</button>
+    <button type="button" id="reset" class="btn ghost">Đặt lại</button>
+  </div>
+  <p class="pnote">Tiến độ chỉ lưu trên chính máy của bạn. Trang này không gửi bất kỳ thông tin nào đi đâu.</p>
+</div>
+
+<section class="acc" data-i="0">
+  <h2 class="acc-h"><button type="button" class="acc-b" aria-expanded="false" aria-controls="p0"><span class="rn">I</span><span class="tt">Mục đích, yêu cầu</span><span class="chev" aria-hidden="true"></span></button></h2>
+  <div class="acc-p" id="p0" hidden>
 <ul>
   <li>Hỗ trợ Nhân dân trên địa bàn tỉnh tích hợp giấy tờ, liên kết tài khoản trên ứng dụng định danh quốc gia VNeID; trọng tâm là <b>tích hợp tài khoản thanh toán</b> và <b>liên kết tài khoản an sinh xã hội</b>.</li>
   <li>Bảo đảm mọi công dân từ đủ 15 tuổi đã được cấp tài khoản định danh điện tử mức độ 2 đều được tiếp cận, hướng dẫn; ưu tiên người cao tuổi, người bệnh, người khuyết tật, người ít có điều kiện tiếp cận công nghệ và bà con vùng sâu, vùng xa.</li>
   <li>Triển khai thực chất, không hình thức. <b>Mọi hoạt động hỗ trợ Nhân dân đều miễn phí</b>, có cán bộ hướng dẫn trực tiếp.</li>
   <li>Tuyệt đối giữ gìn hình ảnh, lễ tiết, tác phong người cán bộ Công an nhân dân; bảo đảm an toàn thông tin và bảo vệ dữ liệu cá nhân của Nhân dân.</li>
 </ul>
-
-<h2>II. Thời gian và các giai đoạn</h2>
+    <label class="done"><input type="checkbox" class="dk" data-i="0"> Đã quán triệt mục này</label>
+  </div>
+</section>
+<section class="acc" data-i="1">
+  <h2 class="acc-h"><button type="button" class="acc-b" aria-expanded="false" aria-controls="p1"><span class="rn">II</span><span class="tt">Thời gian và các giai đoạn</span><span class="chev" aria-hidden="true"></span></button></h2>
+  <div class="acc-p" id="p1" hidden>
 <table>
   <tr><th>Giai đoạn</th><th>Thời gian</th><th>Nội dung trọng tâm</th></tr>
   <tr><td>03 ngày đầu</td><td>28/11 – 30/11/2026</td><td>Rà soát, phân loại, ra quân</td></tr>
@@ -117,8 +200,12 @@ footer a{color:var(--brand)}
   <tr><td>03 ngày cuối</td><td>10/12 – 12/12/2026</td><td>Xử lý dứt điểm các trường hợp còn tồn</td></tr>
 </table>
 <p>Các đơn vị bám sát tiến độ từng giai đoạn, kết thúc mỗi giai đoạn có đánh giá kết quả và điều chỉnh phương án cho giai đoạn tiếp theo. <b>Toàn bộ trường hợp còn tồn phải được xử lý dứt điểm trước khi kết thúc ngày 12/12/2026.</b></p>
-
-<h2>III. Chỉ tiêu Chiến dịch</h2>
+    <label class="done"><input type="checkbox" class="dk" data-i="1"> Đã quán triệt mục này</label>
+  </div>
+</section>
+<section class="acc" data-i="2">
+  <h2 class="acc-h"><button type="button" class="acc-b" aria-expanded="false" aria-controls="p2"><span class="rn">III</span><span class="tt">Chỉ tiêu Chiến dịch</span><span class="chev" aria-hidden="true"></span></button></h2>
+  <div class="acc-p" id="p2" hidden>
 <table>
   <tr><th>Chỉ tiêu</th><th>Nội dung</th></tr>
   <tr><td class="n">80%</td><td>Tối thiểu công dân từ đủ 15 tuổi đã có định danh mức độ 2 thực hiện tích hợp, liên kết</td></tr>
@@ -128,8 +215,12 @@ footer a{color:var(--brand)}
   <tr><td class="n">05</td><td>Tổ công tác tăng cường, 50 đồng chí</td></tr>
   <tr><td class="n">135</td><td>Xã, phường triển khai đồng bộ</td></tr>
 </table>
-
-<h2>IV. Địa bàn trọng điểm và phân công tổ công tác</h2>
+    <label class="done"><input type="checkbox" class="dk" data-i="2"> Đã quán triệt mục này</label>
+  </div>
+</section>
+<section class="acc" data-i="3">
+  <h2 class="acc-h"><button type="button" class="acc-b" aria-expanded="false" aria-controls="p3"><span class="rn">IV</span><span class="tt">Địa bàn trọng điểm và phân công tổ công tác</span><span class="chev" aria-hidden="true"></span></button></h2>
+  <div class="acc-p" id="p3" hidden>
 <p>Mỗi Tổ công tác gồm 10 đồng chí thuộc lực lượng công nghệ số Công an tỉnh.</p>
 <table>
   <tr><th>Tổ công tác</th><th>Địa bàn hỗ trợ</th></tr>
@@ -139,8 +230,12 @@ footer a{color:var(--brand)}
   <tr><td>Tổ công tác số 04</td><td>Công an phường Quy Nhơn</td></tr>
   <tr><td>Tổ công tác số 05</td><td>Công an xã Tuy Phước</td></tr>
 </table>
-
-<h2>V. Nhiệm vụ cụ thể phải thực hiện</h2>
+    <label class="done"><input type="checkbox" class="dk" data-i="3"> Đã quán triệt mục này</label>
+  </div>
+</section>
+<section class="acc" data-i="4">
+  <h2 class="acc-h"><button type="button" class="acc-b" aria-expanded="false" aria-controls="p4"><span class="rn">V</span><span class="tt">Nhiệm vụ cụ thể phải thực hiện</span><span class="chev" aria-hidden="true"></span></button></h2>
+  <div class="acc-p" id="p4" hidden>
 <ul>
   <li><b>Rà soát, phân loại 100%</b> công dân từ đủ 15 tuổi đã có định danh mức độ 2 nhưng chưa tích hợp tài khoản thanh toán, chưa liên kết tài khoản an sinh xã hội — rõ họ tên, địa chỉ, tình trạng và nguyên nhân.</li>
   <li>Phân loại cụ thể: chưa tiếp cận được; đã tuyên truyền nhưng chưa thực hiện; thường xuyên vắng mặt; người cao tuổi, người ốm đau, khuyết tật; vùng sâu, vùng xa; khó khăn về thiết bị, thao tác, kỹ thuật. <b>Không để có tên trong danh sách nhưng không xác định được nguyên nhân.</b></li>
@@ -149,8 +244,12 @@ footer a{color:var(--brand)}
   <li>Lồng ghép <b>“Ngày thứ Bảy tình nguyện”</b>, <b>“Ngày Chủ nhật cùng Công an xã, phường”</b>, lấy kết quả hỗ trợ Nhân dân làm nội dung trọng tâm.</li>
   <li>Triển khai mô hình <b>“Mỗi học sinh, một công dân số”</b>: học sinh từ đủ 15 tuổi đã có định danh mức độ 2 và có điện thoại thông minh được hướng dẫn ngay tại trường.</li>
 </ul>
-
-<h2>VI. Nội dung hướng dẫn Nhân dân</h2>
+    <label class="done"><input type="checkbox" class="dk" data-i="4"> Đã quán triệt mục này</label>
+  </div>
+</section>
+<section class="acc" data-i="5">
+  <h2 class="acc-h"><button type="button" class="acc-b" aria-expanded="false" aria-controls="p5"><span class="rn">VI</span><span class="tt">Nội dung hướng dẫn Nhân dân</span><span class="chev" aria-hidden="true"></span></button></h2>
+  <div class="acc-p" id="p5" hidden>
 <p>Ba nhóm việc, trong đó hai nhóm đầu là trọng tâm của Chiến dịch:</p>
 <ul>
   <li><b>Tích hợp tài khoản thanh toán (trọng tâm):</b> gắn tài khoản ngân hàng vào VNeID để thanh toán phí, lệ phí dịch vụ công ngay trên ứng dụng.</li>
@@ -158,8 +257,12 @@ footer a{color:var(--brand)}
   <li><b>Tích hợp giấy tờ, cập nhật thông tin:</b> đưa các giấy tờ thường dùng lên VNeID và cập nhật thông tin cơ bản của công dân.</li>
 </ul>
 <p style="margin-top:12px"><b>05 loại thông tin, giấy tờ cơ bản</b> (Phụ lục I Nghị quyết số 66.22/2026/NQ-CP): (1) Giấy khai sinh; (2) Thẻ ngân hàng / tài khoản thanh toán / ví điện tử / tài khoản tiền di động; (3) Tài khoản an sinh xã hội; (4) Số thuê bao di động; (5) Sổ sức khỏe điện tử.</p>
-
-<h2>VII. Nội dung phải nắm để giải thích cho Nhân dân</h2>
+    <label class="done"><input type="checkbox" class="dk" data-i="5"> Đã quán triệt mục này</label>
+  </div>
+</section>
+<section class="acc" data-i="6">
+  <h2 class="acc-h"><button type="button" class="acc-b" aria-expanded="false" aria-controls="p6"><span class="rn">VII</span><span class="tt">Nội dung phải nắm để giải thích cho Nhân dân</span><span class="chev" aria-hidden="true"></span></button></h2>
+  <div class="acc-p" id="p6" hidden>
 <p>Khi được hỏi về quyền lợi, cán bộ, chiến sĩ trả lời đúng và đủ điều kiện, không nói thiếu dẫn đến Nhân dân hiểu sai:</p>
 <ul>
   <li>Từ <b>15/8/2026 đến hết 28/02/2027</b>, công dân có tài khoản định danh điện tử mức độ 2, đã <b>tích hợp đủ 05 loại giấy tờ cơ bản</b> và <b>nộp hồ sơ qua dịch vụ công trực tuyến</b> thì được miễn, giảm một số khoản phí, lệ phí (Nghị quyết số 66.22/2026/NQ-CP; Thông tư số 117/2026/TT-BTC).</li>
@@ -170,8 +273,12 @@ footer a{color:var(--brand)}
     </ul>
   </li>
 </ul>
-
-<h2>VIII. Kỷ luật, lễ tiết, an toàn thông tin</h2>
+    <label class="done"><input type="checkbox" class="dk" data-i="6"> Đã quán triệt mục này</label>
+  </div>
+</section>
+<section class="acc" data-i="7">
+  <h2 class="acc-h"><button type="button" class="acc-b" aria-expanded="false" aria-controls="p7"><span class="rn">VIII</span><span class="tt">Kỷ luật, lễ tiết, an toàn thông tin</span><span class="chev" aria-hidden="true"></span></button></h2>
+  <div class="acc-p" id="p7" hidden>
 <div class="note hard">
   <b class="h">Nghiêm cấm</b>
   <p><b>TUYỆT ĐỐI KHÔNG yêu cầu Nhân dân cung cấp mật khẩu, mã OTP hoặc thông tin bảo mật tài khoản ngân hàng.</b></p>
@@ -182,21 +289,44 @@ footer a{color:var(--brand)}
   <li>Bảo đảm an toàn thông tin, bảo vệ dữ liệu cá nhân thu thập trong quá trình rà soát; không sao chép, chia sẻ danh sách ra ngoài phạm vi công tác.</li>
   <li>Đồng thời tuyên truyền để Nhân dân cảnh giác: ai hỏi mật khẩu, mã OTP — dù xưng là công an, ngân hàng hay cán bộ hỗ trợ — đều là lừa đảo.</li>
 </ul>
-
-<h2>IX. Chế độ báo cáo</h2>
+    <label class="done"><input type="checkbox" class="dk" data-i="7"> Đã quán triệt mục này</label>
+  </div>
+</section>
+<section class="acc" data-i="8">
+  <h2 class="acc-h"><button type="button" class="acc-b" aria-expanded="false" aria-controls="p8"><span class="rn">IX</span><span class="tt">Chế độ báo cáo</span><span class="chev" aria-hidden="true"></span></button></h2>
+  <div class="acc-p" id="p8" hidden>
 <ul>
   <li>Cập nhật kết quả về Công an tỉnh qua <b>Phòng PC06 trước 15h00 hằng ngày</b>.</li>
   <li>Báo cáo bằng văn bản định kỳ vào <b>thứ Ba hằng tuần</b>.</li>
   <li>Gửi <b>Phòng PX03 (qua Ban Thanh niên)</b> kết quả huy động lực lượng.</li>
   <li>Số liệu báo cáo phải trung thực, có đối chiếu danh sách; không báo cáo ước lượng, không làm đẹp số liệu.</li>
 </ul>
-
-<h2>X. Tổ chức thực hiện</h2>
+    <label class="done"><input type="checkbox" class="dk" data-i="8"> Đã quán triệt mục này</label>
+  </div>
+</section>
+<section class="acc" data-i="9">
+  <h2 class="acc-h"><button type="button" class="acc-b" aria-expanded="false" aria-controls="p9"><span class="rn">X</span><span class="tt">Tổ chức thực hiện</span><span class="chev" aria-hidden="true"></span></button></h2>
+  <div class="acc-p" id="p9" hidden>
 <ul>
   <li>Toàn thể cán bộ, chiến sĩ quán triệt và thực hiện nghiêm nội dung trên.</li>
   <li>Kết quả thực hiện Chiến dịch được gắn với đánh giá công tác Đoàn, Hội năm 2026.</li>
   <li>Trong quá trình thực hiện, khó khăn, vướng mắc báo cáo ngay về chỉ huy đơn vị để xử lý, không tự ý giải quyết ngoài quy định.</li>
 </ul>
+    <label class="done"><input type="checkbox" class="dk" data-i="9"> Đã quán triệt mục này</label>
+  </div>
+</section>
+
+<section id="quiz">
+  <h2 class="qh">Tự kiểm tra nhận thức</h2>
+  <p class="qsub">10 câu, chọn 1 đáp án. Chấm điểm ngay, có dẫn chiếu mục để tra lại. Đạt yêu cầu: <b>8/10 trở lên</b>.</p>
+  <div id="qlist"></div>
+  <div class="qfoot">
+    <button type="button" id="grade" class="btn solid">Chấm điểm</button>
+    <button type="button" id="again" class="btn ghost">Làm lại</button>
+  </div>
+  <div id="qres" hidden></div>
+</section>
+
 
 <p class="motto">“Ba nhất: Kỷ luật nhất – Trung thành nhất – Gần dân nhất”
   <span>Triển khai đồng bộ trên địa bàn 135 xã, phường</span></p>
@@ -206,5 +336,150 @@ footer a{color:var(--brand)}
 </footer>
 
 </div>
+
+<script>
+(function(){
+  "use strict";
+  var KEY="qtcd15-v1";
+  var accs=[].slice.call(document.querySelectorAll(".acc"));
+  var TOTAL=accs.length;
+
+  function load(){ try{ var v=JSON.parse(localStorage.getItem(KEY)||"[]"); return Array.isArray(v)?v:[]; }catch(e){ return []; } }
+  function save(a){ try{ localStorage.setItem(KEY, JSON.stringify(a)); }catch(e){} }
+
+  function paint(){
+    var d=load(), n=0;
+    accs.forEach(function(sec){
+      var i=sec.dataset.i, on=d.indexOf(i)>-1;
+      sec.classList.toggle("ok",on);
+      var cb=sec.querySelector(".dk"); if(cb) cb.checked=on;
+      if(on) n++;
+    });
+    document.getElementById("pnum").textContent=n+"/"+TOTAL+" mục";
+    document.getElementById("pfill").style.width=(n/TOTAL*100)+"%";
+  }
+
+  function toggle(sec,force){
+    var btn=sec.querySelector(".acc-b"), pan=sec.querySelector(".acc-p");
+    var open = (force===undefined) ? !sec.classList.contains("open") : force;
+    sec.classList.toggle("open",open);
+    btn.setAttribute("aria-expanded", open?"true":"false");
+    pan.hidden=!open;
+  }
+
+  accs.forEach(function(sec){
+    sec.querySelector(".acc-b").addEventListener("click",function(){ toggle(sec); });
+    var cb=sec.querySelector(".dk");
+    if(cb) cb.addEventListener("change",function(){
+      var d=load(), i=sec.dataset.i, k=d.indexOf(i);
+      if(cb.checked){ if(k<0) d.push(i); } else if(k>-1){ d.splice(k,1); }
+      save(d); paint();
+    });
+  });
+  document.getElementById("openAll").addEventListener("click",function(){ accs.forEach(function(s){toggle(s,true);}); });
+  document.getElementById("shutAll").addEventListener("click",function(){ accs.forEach(function(s){toggle(s,false);}); });
+  document.getElementById("reset").addEventListener("click",function(){
+    if(!confirm("Đặt lại toàn bộ tiến độ quán triệt trên máy này?")) return;
+    save([]); paint();
+  });
+  paint();
+  toggle(accs[0],true);
+
+  /* ===== tự kiểm tra nhận thức ===== */
+  var Q=[
+   {q:"Chiến dịch “15 ngày, đêm” được triển khai trong khoảng thời gian nào?",
+    a:["Từ 28/11/2026 đến 12/12/2026","Từ 01/12/2026 đến 15/12/2026","Từ 15/11/2026 đến 30/11/2026"],c:0,
+    e:"Mục II — 15 ngày, đêm, chia làm 3 giai đoạn: 03 ngày đầu, 09 ngày tiếp theo, 03 ngày cuối."},
+   {q:"Chỉ tiêu tối thiểu công dân từ đủ 15 tuổi đã có định danh mức độ 2 thực hiện tích hợp, liên kết?",
+    a:["70%","80%","100%"],c:1,
+    e:"Mục III — tối thiểu 80% tích hợp, liên kết; riêng việc rà soát, phân loại phải đạt 100%."},
+   {q:"Hai nhóm việc trọng tâm của Chiến dịch là gì?",
+    a:["Tích hợp giấy tờ và cập nhật thông tin công dân","Tích hợp tài khoản thanh toán và liên kết tài khoản an sinh xã hội","Cấp căn cước và kích hoạt định danh mức độ 2"],c:1,
+    e:"Mục VI — trong ba nhóm việc, hai nhóm đầu là trọng tâm của Chiến dịch."},
+   {q:"Phải tích hợp bao nhiêu loại thông tin, giấy tờ cơ bản thì mới được miễn, giảm phí, lệ phí?",
+    a:["03 loại","05 loại","12 loại"],c:1,
+    e:"Mục VI — 05 loại cơ bản theo Phụ lục I Nghị quyết số 66.22/2026/NQ-CP. Thiếu một loại là chưa đủ điều kiện."},
+   {q:"Giấy tờ nào sau đây KHÔNG nằm trong 05 loại cơ bản?",
+    a:["Giấy khai sinh","Giấy phép lái xe","Sổ sức khỏe điện tử"],c:1,
+    e:"Mục VI — 05 loại cơ bản gồm: giấy khai sinh; thẻ ngân hàng / tài khoản thanh toán / ví điện tử / tài khoản tiền di động; tài khoản an sinh xã hội; số thuê bao di động; sổ sức khỏe điện tử. Giấy phép lái xe chỉ phải tích hợp thêm khi làm chính thủ tục về giấy phép lái xe."},
+   {q:"Ngoài việc tích hợp đủ 05 loại cơ bản, điều kiện bắt buộc còn lại để được miễn, giảm là gì?",
+    a:["Nộp hồ sơ qua dịch vụ công trực tuyến","Nộp hồ sơ trực tiếp tại trung tâm phục vụ hành chính công","Có tài khoản ngân hàng mở tại ngân hàng thương mại nhà nước"],c:0,
+    e:"Mục VII — chính sách miễn, giảm chỉ áp dụng cho hồ sơ nộp theo hình thức trực tuyến."},
+   {q:"Người dân mua ô tô mới, nộp lệ phí trước bạ lần đầu thì có được giảm không?",
+    a:["Có, được giảm 50%","Không — chỉ giảm từ lần nộp thứ 2 trở đi","Có, nếu đã tích hợp đủ 05 loại giấy tờ"],c:1,
+    e:"Mục VII, điểm nhấn 2 — chỉ giảm khi nộp lần thứ 2 trở đi, tức sang tên xe đã qua sử dụng. Ngoài ra bên chuyển nhượng cũng phải tích hợp đủ 05 loại, mã số thuế cá nhân và thông tin đăng ký xe."},
+   {q:"Trường hợp nào cán bộ, chiến sĩ được hỏi mã OTP hoặc mật khẩu của người dân?",
+    a:["Khi người dân không tự thao tác được","Khi được người dân đồng ý","Không có trường hợp nào — nghiêm cấm tuyệt đối"],c:2,
+    e:"Mục VIII — tuyệt đối không yêu cầu Nhân dân cung cấp mật khẩu, mã OTP hoặc thông tin bảo mật tài khoản ngân hàng. Đồng thời phải tuyên truyền để Nhân dân cảnh giác với mọi yêu cầu kiểu đó."},
+   {q:"Kết quả thực hiện được cập nhật về Công an tỉnh qua Phòng PC06 vào thời điểm nào?",
+    a:["Trước 15h00 hằng ngày","Trước 17h00 hằng ngày","Thứ Ba hằng tuần"],c:0,
+    e:"Mục IX — cập nhật trước 15h00 hằng ngày; báo cáo bằng văn bản định kỳ vào thứ Ba hằng tuần."},
+   {q:"Phương châm của Chiến dịch là gì?",
+    a:["“Nắm từng địa bàn – rà từng trường hợp – hỗ trợ từng người dân”","“Mỗi học sinh, một công dân số”","“Ba nhất: Kỷ luật nhất – Trung thành nhất – Gần dân nhất”"],c:0,
+    e:"Phần đầu bản quán triệt. “Mỗi học sinh, một công dân số” là tên mô hình ở mục V; “Ba nhất” là khẩu hiệu hành động, không phải phương châm của Chiến dịch."}
+  ];
+
+  var list=document.getElementById("qlist");
+  Q.forEach(function(it,i){
+    var d=document.createElement("div"); d.className="qc"; d.dataset.i=i;
+    var h='<div class="qn">Câu '+(i+1)+'</div><div class="qq"></div>';
+    d.innerHTML=h;
+    d.querySelector(".qq").textContent=it.q;
+    it.a.forEach(function(opt,j){
+      var l=document.createElement("label");
+      var r=document.createElement("input");
+      r.type="radio"; r.name="q"+i; r.value=j;
+      var sp=document.createElement("span"); sp.textContent=opt;
+      l.appendChild(r); l.appendChild(sp); d.appendChild(l);
+    });
+    list.appendChild(d);
+  });
+
+  function clearMarks(){
+    [].forEach.call(list.querySelectorAll("label"),function(l){ l.classList.remove("right","wrong"); });
+    [].forEach.call(list.querySelectorAll(".qex"),function(x){ x.remove(); });
+  }
+
+  document.getElementById("grade").addEventListener("click",function(){
+    clearMarks();
+    var score=0, missing=0;
+    Q.forEach(function(it,i){
+      var card=list.querySelector('.qc[data-i="'+i+'"]');
+      var labels=[].slice.call(card.querySelectorAll("label"));
+      var picked=-1;
+      labels.forEach(function(l,j){ if(l.querySelector("input").checked) picked=j; });
+      if(picked<0) missing++;
+      labels[it.c].classList.add("right");
+      if(picked>-1 && picked!==it.c) labels[picked].classList.add("wrong");
+      if(picked===it.c) score++;
+      var ex=document.createElement("div"); ex.className="qex";
+      var b=document.createElement("b"); b.textContent=(picked===it.c?"Đúng. ":"Căn cứ: ");
+      ex.appendChild(b); ex.appendChild(document.createTextNode(it.e));
+      card.appendChild(ex);
+    });
+    var res=document.getElementById("qres");
+    res.hidden=false;
+    res.className=(score>=8?"pass":"fail");
+    res.innerHTML="";
+    var sc=document.createElement("div"); sc.className="sc"; sc.textContent=score+"/"+Q.length;
+    var vd=document.createElement("div"); vd.className="vd";
+    vd.textContent = score>=8 ? "Đạt yêu cầu quán triệt."
+      : (missing>0 ? "Chưa đạt — còn "+missing+" câu chưa chọn. Đọc lại các mục được dẫn chiếu rồi làm lại."
+                   : "Chưa đạt. Đọc lại các mục được dẫn chiếu bên dưới từng câu rồi làm lại.");
+    res.appendChild(sc); res.appendChild(vd);
+    res.scrollIntoView({behavior:"smooth",block:"center"});
+  });
+
+  document.getElementById("again").addEventListener("click",function(){
+    clearMarks();
+    [].forEach.call(list.querySelectorAll("input"),function(r){ r.checked=false; });
+    document.getElementById("qres").hidden=true;
+    document.getElementById("quiz").scrollIntoView({behavior:"smooth",block:"start"});
+  });
+
+  window.addEventListener("beforeprint",function(){ accs.forEach(function(s){toggle(s,true);}); });
+})();
+</script>
+
 </body>
 </html>
