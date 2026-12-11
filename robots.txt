@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /quan-triet-chien-dich.html
