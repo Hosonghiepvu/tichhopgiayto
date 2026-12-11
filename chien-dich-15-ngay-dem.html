@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hướng dẫn người dân tích hợp 5 loại giấy tờ cần thiết trên VNeID</title>
+<meta name="description" content="Hướng dẫn người dân tích hợp 05 loại giấy tờ, thông tin cần thiết trên ứng dụng VNeID: giấy khai sinh, tài khoản thanh toán, tài khoản an sinh xã hội, số thuê bao di động, sổ sức khoẻ điện tử. Chạm vào từng loại để xem lợi ích và các bước làm.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hướng dẫn người dân tích hợp 5 loại giấy tờ cần thiết trên VNeID">
+<meta property="og:url" content="https://hosonghiepvu.github.io/tichhopgiayto/chien-dich-15-ngay-dem.html">
+<meta property="og:image" content="https://hosonghiepvu.github.io/tichhopgiayto/og-tich-hop-vneid.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hướng dẫn người dân tích hợp 5 loại giấy tờ cần thiết trên VNeID">
+<meta property="og:locale" content="vi_VN">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:description" content="Giấy khai sinh, tài khoản thanh toán, tài khoản an sinh xã hội, số thuê bao di động, sổ sức khoẻ điện tử. Chạm vào từng loại để xem lợi ích và các bước làm. Cán bộ Công an không bao giờ hỏi mật khẩu hay mã OTP của bạn.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Serif:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F7F4F1; --surface:#FFFFFF; --ink:#1C1A19; --muted:#6D645E; --rule:#E4DCD4;
+  --brand:#B4121F; --brand-soft:#FAE9E9; --gold:#A8801C; --gold-soft:#FBF3DD;
+  --red:#B4121F; --red-soft:#FAE9E9; --blue:#2F4F7A; --blue-soft:#E6ECF4;
+  --sans:"Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --serif:"Noto Serif", Georgia, "Times New Roman", serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#15100F; --surface:#1F1817; --ink:#EFE8E4; --muted:#A99E98; --rule:#362D2A;
+    --brand:#F0767E; --brand-soft:#2C1618; --gold:#DEB95C; --gold-soft:#2A2316;
+    --red:#F0767E; --red-soft:#2C1618; --blue:#86A9D8; --blue-soft:#19202B;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#15100F; --surface:#1F1817; --ink:#EFE8E4; --muted:#A99E98; --rule:#362D2A;
+  --brand:#F0767E; --brand-soft:#2C1618; --gold:#DEB95C; --gold-soft:#2A2316;
+  --red:#F0767E; --red-soft:#2C1618; --blue:#86A9D8; --blue-soft:#19202B;
+}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-text-size-adjust:100%;overflow-x:hidden}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:5px;z-index:50;
+  background:linear-gradient(90deg,#A81622 0%,#E0B13C 50%,#A81622 100%)}
+.wrap{max-width:660px;margin:0 auto;padding:0 18px}
+h1,h2,h3{font-family:var(--serif);letter-spacing:-.01em}
+a{color:var(--brand)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:8px}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity .62s cubic-bezier(.2,.7,.3,1),transform .62s cubic-bezier(.2,.7,.3,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){
+  .rv{opacity:1;transform:none;transition:none}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+}
+
+/* ---------- hero ---------- */
+.hero{padding-top:30px;padding-bottom:10px;position:relative;text-align:center}
+.hero::before{content:"";position:absolute;inset:-70px 0 auto 0;height:380px;z-index:-1;
+  background:radial-gradient(135% 60% at 50% 38%,var(--brand-soft),transparent 72%)}
+
+/* bảng hiệu tiêu đề */
+.banner{position:relative;overflow:hidden;border-radius:18px;padding:30px 20px 26px;
+  background:linear-gradient(165deg,#C01425 0%,#9A101C 58%,#7C0D17 100%);
+  box-shadow:0 20px 44px -26px rgba(140,15,25,.9)}
+.banner::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;
+  background:linear-gradient(90deg,#D9A531,#F7DC8A 50%,#D9A531)}
+.banner::after{content:"";position:absolute;left:-30%;right:-30%;bottom:-62%;height:230px;border-radius:50%;
+  background:radial-gradient(60% 60% at 50% 50%,rgba(255,255,255,.11),transparent 70%);pointer-events:none}
+.banner > *{position:relative;z-index:1}
+.banner .unit{color:rgba(255,255,255,.82);margin:0 0 15px;font-size:11px;letter-spacing:.19em;line-height:1.5}
+.banner .unit span{display:block;color:#F2CE6B;font-size:12.5px;font-weight:700;letter-spacing:.17em}
+.banner h1{font-family:var(--sans);font-weight:800;text-transform:uppercase;color:#fff;max-width:none;
+  font-size:clamp(23px,6.3vw,37px);line-height:1.24;letter-spacing:-.005em;margin:0;
+  text-shadow:0 2px 16px rgba(0,0,0,.28)}
+.banner h1 .q{color:#F7DC8A;display:block;margin-top:6px}
+.banner .bar{display:block;width:56px;height:3px;border-radius:2px;background:#F2CE6B;margin:16px auto 0}
+.banner .tag{color:rgba(255,255,255,.9);font-family:var(--sans);font-weight:500;font-size:14px;
+  margin:13px auto 0;max-width:34ch}
+.banner .tag b{color:#fff;font-weight:700}
+.unit{font-size:12.5px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--brand);margin:0 0 18px}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);background:var(--gold-soft);border:1px solid var(--gold);padding:6px 14px;border-radius:999px}
+.badge .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);animation:blip 1.8s ease-in-out infinite}
+@keyframes blip{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(.7)}}
+h1{font-size:clamp(28px,7.4vw,44px);line-height:1.08;margin:18px auto 6px;font-weight:700;max-width:20ch;text-wrap:balance}
+h1 .q{color:var(--brand);display:block}
+.tag{font-family:var(--sans);font-weight:600;font-size:clamp(15px,4vw,18px);color:var(--ink);margin:0 auto 20px;max-width:30ch}
+.when{display:inline-flex;align-items:center;gap:10px;font-size:14.5px;font-weight:600;background:var(--surface);border:1px solid var(--rule);border-radius:999px;padding:8px 18px}
+.when b{color:var(--brand)}
+
+/* đếm ngược */
+.cd{margin:22px auto 6px;max-width:360px}
+.cd .n{font-family:var(--serif);font-weight:700;font-size:clamp(44px,13vw,64px);line-height:1;color:var(--gold);font-variant-numeric:tabular-nums}
+.cd .l{font-size:13.5px;color:var(--muted);margin-top:2px}
+
+/* ---------- tiến trình ---------- */
+.phases{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:26px 0 8px}
+@media(min-width:520px){.phases{grid-template-columns:3fr 9fr 3fr}}
+.ph{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:10px 8px;text-align:center;position:relative;overflow:hidden;transition:border-color .3s,background .3s}
+.ph b{display:block;font-size:12.5px;line-height:1.25}
+.ph span{display:block;font-size:11px;color:var(--muted);margin-top:4px;line-height:1.3}
+.ph.now{border-color:var(--gold);background:var(--gold-soft)}
+.ph.now::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(184,145,47,.22),transparent);animation:sweep 2.6s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-100%)}60%,100%{transform:translateX(100%)}}
+.ph.done{opacity:.55}
+.ph .pin{display:block;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-top:5px}
+
+/* ---------- tabs ---------- */
+.tabs{position:sticky;top:0;z-index:20;background:var(--paper);padding:14px 0 12px;border-bottom:1px solid var(--rule);margin-top:26px}
+.tabs .inner{display:flex;gap:8px;max-width:624px;margin:0 auto;padding:0 18px}
+.tab{flex:1;border:1px solid var(--rule);background:var(--surface);color:var(--ink);font:600 14px var(--sans);padding:10px 12px;border-radius:10px;cursor:pointer;transition:background .22s,color .22s,border-color .22s}
+.tab[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:var(--paper)}
+
+section{padding:28px 0 6px}
+h2{font-size:clamp(22px,5.6vw,29px);margin:0 0 6px;font-weight:700;color:var(--brand)}
+h2 + .sub{margin:0 0 20px;color:var(--muted);font-size:14.5px}
+
+/* ---------- 3 việc ---------- */
+.jobs{display:grid;grid-template-columns:1fr;gap:10px}
+.job{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:16px}
+.job .ic{flex:none;width:40px;height:40px;border-radius:11px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center}
+.job h3{margin:0 0 3px;font-size:16.5px}
+.job p{margin:0;font-size:14px;color:var(--muted)}
+.job.star{border-color:var(--gold);background:var(--gold-soft)}
+.job.star .ic{background:var(--surface);color:var(--gold)}
+.job.star .pin{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold);border-radius:999px;padding:1px 8px;margin-left:7px;vertical-align:2px}
+
+/* ---------- lưới bấm mở ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.tile{position:relative;text-align:left;background:var(--surface);border:1px solid var(--rule);border-radius:13px;padding:15px 14px 14px;cursor:pointer;font:inherit;color:inherit;
+  transition:transform .22s cubic-bezier(.2,.7,.3,1),box-shadow .22s,border-color .22s}
+.tile:hover,.tile:focus-visible{transform:translateY(-3px);border-color:var(--brand);box-shadow:0 10px 26px -16px rgba(30,90,67,.75)}
+.tile .ic{width:34px;height:34px;border-radius:9px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;margin-bottom:10px}
+.tile b{display:block;font-size:14.5px;line-height:1.3}
+.tile .more{display:block;font-size:11.5px;color:var(--gold);font-weight:600;margin-top:8px}
+.tile .more::after{content:" ↗"}
+.tile.gold .ic{background:var(--gold-soft);color:var(--gold)}
+.tile.gold{border-color:var(--gold)}
+
+/* ---------- căn cứ, các bước ---------- */
+.cite{display:block;font-size:12.5px;color:var(--muted);border-left:2px solid var(--gold);padding-left:10px;margin:14px 0 0}
+.step-h{font-size:16.5px;margin:22px 0 10px;color:var(--ink)}
+.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.steps li{counter-increment:s;background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:15px 16px 14px 52px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:14px;top:14px;width:26px;height:26px;border-radius:8px;
+  background:var(--brand);color:var(--paper);font:700 13px var(--sans);display:grid;place-items:center}
+.steps li > b{display:block;font-size:15px;margin-bottom:4px;color:var(--brand)}
+.steps li > span{display:block;font-size:14px}
+.steps li span b{color:var(--ink)}
+
+/* ---------- sơ đồ tỏa tròn ---------- */
+.hub{position:relative;width:100%;max-width:360px;margin:0 auto;aspect-ratio:1/1}
+.hub .spokes{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.hub .spokes line{stroke:var(--rule);stroke-width:1.5;stroke-dasharray:var(--len,200);stroke-dashoffset:var(--len,200)}
+.hub.in .spokes line{animation:draw .9s cubic-bezier(.4,0,.2,1) forwards;animation-delay:calc(var(--i)*60ms + 200ms)}
+@keyframes draw{to{stroke-dashoffset:0}}
+.hub .spokes line.on{stroke:var(--gold);stroke-width:2.5}
+
+.core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:106px;height:106px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-content:center;text-align:center;padding:9px;z-index:2;
+  overflow:hidden;box-shadow:0 0 0 6px var(--brand-soft)}
+.core b{display:block;font-family:var(--serif);font-size:15px;line-height:1.2}
+.core span{display:block;font-size:10.5px;opacity:.82;margin-top:3px;line-height:1.3}
+.core.sm b{font-size:11.5px;line-height:1.18}
+.core.sm span{font-size:9px;margin-top:2px}
+.core .ring{position:absolute;inset:-7px;border-radius:50%;border:2px solid var(--brand);opacity:0;animation:halo 3s ease-out infinite}
+@keyframes halo{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.45);opacity:0}}
+
+.node{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:9px;
+  width:76px;background:none;border:0;padding:0;cursor:pointer;font:inherit;color:inherit;z-index:3;
+  opacity:0;animation:nodeIn .45s cubic-bezier(.2,1.4,.4,1) forwards}
+.hub:not(.in) .node{animation-play-state:paused}
+@keyframes nodeIn{from{opacity:0;transform:translate(-50%,-50%) scale(.4)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+.node .bub{width:50px;height:50px;border-radius:50%;background:var(--surface);border:1.5px solid var(--rule);color:var(--brand);
+  display:grid;place-items:center;transition:transform .22s cubic-bezier(.2,.7,.3,1),border-color .22s,background .22s,box-shadow .22s}
+.node em{font-style:normal;font-size:10.5px;font-weight:600;line-height:1.2;text-align:center;color:var(--muted);transition:color .22s}
+.node:hover .bub,.node:focus-visible .bub{transform:scale(1.12);border-color:var(--brand)}
+.node.key .bub{border-color:var(--gold);background:var(--gold-soft);color:var(--gold)}
+.node.sel .bub{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 0 0 5px var(--brand-soft);transform:scale(1.14)}
+.node.sel.key .bub{background:var(--gold);border-color:var(--gold);color:#fff;box-shadow:0 0 0 5px var(--gold-soft)}
+.node.sel em{color:var(--ink)}
+
+.detail{margin:14px auto 0;max-width:560px;background:var(--surface);border:1px solid var(--brand);border-radius:14px;padding:18px 18px 16px;text-align:left;
+  animation:slideIn .34s cubic-bezier(.2,.9,.3,1)}
+@keyframes slideIn{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+.detail h3{margin:0 0 9px;font-size:18px;color:var(--brand)}
+.detail.key{border-color:var(--gold)}
+.detail.key h3{color:var(--gold)}
+.detail p{margin:0 0 9px;font-size:14.5px}
+.detail p:last-child{margin-bottom:0}
+.detail .sec-h{display:flex;align-items:center;gap:9px;margin:17px 0 10px;font:700 14px var(--sans);color:var(--ink)}
+.detail h3 + .sec-h{margin-top:13px}
+.detail .sec-h::before{content:"";flex:0 0 18px;height:2px;border-radius:2px;background:var(--gold)}
+.detail .src{margin:14px 0 0;font-size:12.5px;color:var(--muted);border-left:2px solid var(--gold);padding-left:10px}
+.steps.mini li{padding:13px 14px 12px 46px;border-radius:11px}
+.steps.mini li::before{left:12px;top:12px;width:23px;height:23px;font-size:12px;border-radius:7px}
+.steps.mini li > b{font-size:14.5px}
+.steps.mini li > span{font-size:13.5px}
+.hint{text-align:center;font-size:13px;color:var(--muted);margin:14px 0 0}
+
+/* ---------- nơi hỗ trợ ---------- */
+.places{display:grid;grid-template-columns:1fr;gap:10px}
+.place{background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:15px 16px}
+.place > b{display:block;font-size:15.5px;margin-bottom:3px;color:var(--brand)}
+.place li b{display:inline;font-size:inherit;margin:0;color:var(--ink)}
+.place li em{font-style:normal;color:var(--gold);font-weight:600}
+.place span{font-size:14px;color:var(--muted)}
+.place ul{margin:9px 0 0;padding-left:19px;font-size:14px;color:var(--ink)}
+.place li{margin-bottom:7px;line-height:1.45}
+.place li:last-child{margin-bottom:0}
+.place.cut{border-color:var(--gold)}
+.place.cut > b{color:var(--gold)}
+
+/* ---------- cảnh báo ---------- */
+.warn{background:var(--red-soft);border:1px solid var(--red);border-radius:14px;padding:22px 20px;text-align:center;position:relative;overflow:hidden}
+.warn .mark{width:52px;height:52px;border-radius:50%;background:#A81622;color:#fff;display:grid;place-items:center;margin:0 auto 14px;font-size:28px;font-weight:700;font-family:var(--serif);
+  animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(168,22,34,.5)}70%{box-shadow:0 0 0 16px rgba(168,22,34,0)}}
+.warn.note{background:var(--gold-soft);border-color:var(--gold)}
+.warn.note h3{color:var(--gold)}
+.warn.solid{background:#A81622;border-color:#A81622;color:#fff}
+.warn.solid h3,.warn.solid .big,.warn.solid p{color:#fff}
+.warn.solid .mark{background:#fff;color:#A81622}
+.warn h3{margin:0 0 10px;color:var(--red);font-size:19px}
+.warn p{margin:0 0 10px;font-size:15px}
+.warn p:last-child{margin-bottom:0}
+.warn .big{font-weight:700;font-size:17px;color:var(--red)}
+
+/* ---------- số liệu lực lượng ---------- */
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:10px}
+.num{background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:14px}
+.num .n{font-family:var(--serif);font-weight:700;font-size:28px;line-height:1;color:var(--brand);font-variant-numeric:tabular-nums}
+.num .l{font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.35}
+
+/* ---------- motto ---------- */
+.motto{text-align:center;padding:26px 20px;background:var(--brand);color:#fff;border-radius:14px}
+.motto p{margin:0;font-family:var(--serif);font-weight:700;font-size:clamp(17px,4.6vw,22px);line-height:1.35}
+.motto small{display:block;margin-top:10px;font-family:var(--sans);font-weight:500;font-size:13px;opacity:.85}
+
+/* ---------- checklist nội bộ ---------- */
+.todo{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.todo li{background:var(--surface);border:1px solid var(--rule);border-radius:11px;padding:14px 16px;font-size:14.5px;display:flex;gap:12px;align-items:flex-start}
+.todo .k{flex:none;width:7px;height:7px;border-radius:50%;background:var(--gold);margin-top:8px}
+.todo b{color:var(--brand)}
+
+.panel[hidden]{display:none}
+footer{border-top:1px solid var(--rule);margin-top:36px;padding:22px 0 42px;font-size:12.5px;color:var(--muted);line-height:1.7}
+footer p{margin:0 0 9px}
+</style>
+</head>
+<body>
+
+<header class="hero wrap">
+  <div class="banner rv">
+    <p class="unit">Công an tỉnh Gia Lai<span>Phòng Hồ sơ nghiệp vụ</span></p>
+    <h1>Hướng dẫn người dân<span class="q">tích hợp 5 loại<br>giấy tờ cần thiết</span></h1>
+    <span class="bar" aria-hidden="true"></span>
+    <p class="tag">Trên ứng dụng định danh quốc gia <b>VNeID</b></p>
+  </div>
+</header>
+
+<main>
+
+<section class="wrap">
+  <p class="sub rv">Chạm vào từng biểu tượng để xem <b>đó là gì</b> và <b>các bước làm trên VNeID</b>. Hai ô viền vàng <b>nên làm trước</b>.<br>Trước khi bắt đầu: <b>cập nhật VNeID lên bản mới nhất</b> và đăng nhập tài khoản định danh điện tử <b>mức độ 2</b>.</p>
+
+  <div class="hub rv" id="hub">
+    <svg class="spokes" id="spokes" aria-hidden="true"></svg>
+    <div class="core" id="core">
+      <span class="ring" aria-hidden="true"></span>
+      <b id="core-t">VNeID<br>mức 2</b>
+      <span id="core-s">Chạm biểu tượng quanh đây</span>
+    </div>
+  </div>
+  <div id="detail"></div>
+</section>
+
+<section class="wrap">
+  <h2 class="rv">Tích hợp đủ 5 loại được miễn, giảm phí gì?</h2>
+  <p class="sub rv">Áp dụng từ <b>15/8/2026</b> đến hết <b>28/02/2027</b>, cho người có tài khoản định danh điện tử <b>mức độ 2</b>, đã tích hợp <b>đủ cả 05 loại</b> giấy tờ cơ bản và <b>nộp hồ sơ qua dịch vụ công trực tuyến</b>.</p>
+
+  <div class="places">
+    <div class="place rv"><b>Được miễn hoàn toàn</b>
+      <ul>
+        <li>Lệ phí <b>cấp đổi, cấp lại thẻ căn cước</b></li>
+        <li>Lệ phí <b>đăng ký cư trú</b> — đăng ký thường trú, tạm trú, gia hạn tạm trú, tách hộ</li>
+        <li>Lệ phí <b>đổi, cấp lại giấy phép lái xe</b>, cả trong nước và quốc tế <em>— phải tích hợp thêm chính Giấy phép lái xe</em></li>
+        <li>Lệ phí <b>đổi chứng nhận đăng ký xe và biển số xe</b>; cấp đăng ký, biển số <b>tạm thời</b> <em>— phải tích hợp thêm Chứng nhận đăng ký xe</em></li>
+        <li>Phí <b>cung cấp thông tin lý lịch tư pháp</b> <em>— phải tích hợp thêm thông tin Lý lịch tư pháp</em></li>
+        <li>Phí <b>khai thác, sử dụng thông tin trong cơ sở dữ liệu hộ tịch</b> — bản sao trích lục hộ tịch, bản sao giấy khai sinh</li>
+        <li>Lệ phí <b>cấp hộ chiếu phổ thông trong nước</b>, giấy thông hành, thẻ ABTC <em>— phải tích hợp thêm thông tin Hộ chiếu</em></li>
+        <li>Lệ phí <b>hộ tịch</b>: đăng ký khai sinh cho người đã có hồ sơ, giấy tờ cá nhân; đăng ký lại kết hôn; cấp giấy xác nhận tình trạng hôn nhân <em>— hai thủ tục sau phải tích hợp thêm Giấy đăng ký kết hôn</em></li>
+        <li>Phí <b>thẩm định hồ sơ cấp giấy chứng nhận quyền sử dụng đất</b> — cấp lại do bị mất, đăng ký biến động <em>— phải tích hợp thêm Chứng nhận quyền sử dụng đất</em></li>
+      </ul>
+    </div>
+
+    <div class="place cut rv"><b>Được giảm</b>
+      <ul>
+        <li><b>Nhà, đất</b> nhận chuyển nhượng: giảm <b>10%</b> lệ phí trước bạ</li>
+        <li><b>Ô tô</b> chở người từ 09 chỗ ngồi trở xuống: giảm <b>50%</b> lệ phí trước bạ</li>
+        <li><b>Xe mô tô</b>: giảm <b>100%</b> lệ phí trước bạ</li>
+        <li>Phí <b>đăng ký giao dịch bảo đảm bằng động sản</b>: giảm <b>50%</b> <em>— tài sản là xe thì phải tích hợp thêm Chứng nhận đăng ký xe; là nhà, đất thì tích hợp thêm Giấy chứng nhận quyền sử dụng đất</em></li>
+        <li>Phí <b>thẩm duyệt thiết kế phòng cháy, chữa cháy</b>: giảm <b>50%</b> <em>— phải tích hợp thêm thông tin quyền sử dụng đất, quyền sở hữu tài sản gắn liền với đất hoặc thông tin thiết yếu khác về công trình</em></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="warn note rv" style="margin-top:14px;text-align:left">
+    <h3>Đọc kỹ 4 điều này</h3>
+    <p><b>Phải nộp hồ sơ qua dịch vụ công trực tuyến.</b> Chính sách miễn, giảm chỉ áp dụng cho hồ sơ nộp theo hình thức trực tuyến.</p>
+    <p><b>Ô tô và xe mô tô chỉ được giảm khi nộp lệ phí trước bạ từ lần thứ 2 trở đi</b>, tức là sang tên xe đã qua sử dụng. Mua <b>xe mới</b> là nộp lần đầu, <b>không</b> được giảm.</p>
+    <p>Mỗi loại tài sản — nhà đất; ô tô; xe mô tô — chỉ được giảm <b>01 lần duy nhất trong 1 năm</b>, số tiền giảm <b>tối đa không quá 05 lần mức lương cơ sở</b>.</p>
+    <p>Với nhà đất và xe, <b>bên chuyển nhượng</b> còn phải tích hợp thêm <b>mã số thuế cá nhân</b> và thông tin <b>quyền sử dụng đất</b> hoặc <b>đăng ký xe</b>.</p>
+  </div>
+
+  <p class="cite rv"><b>Người cao tuổi, người khuyết tật, đồng bào dân tộc thiểu số</b> được áp dụng <b>mức ưu đãi cao nhất</b>. Căn cứ: Nghị quyết số 66.22/2026/NQ-CP ngày 09/7/2026 của Chính phủ; Thông tư số 117/2026/TT-BTC ngày 14/8/2026 của Bộ Tài chính.</p>
+</section>
+
+<section class="wrap">
+  <div class="warn solid rv">
+    <div class="mark" aria-hidden="true">!</div>
+    <h3>Cảnh giác lừa đảo</h3>
+    <p class="big">Cán bộ Công an TUYỆT ĐỐI KHÔNG yêu cầu bạn cung cấp mật khẩu, mã OTP hay thông tin bảo mật tài khoản ngân hàng.</p>
+    <p>Ai hỏi những thông tin đó — dù xưng là công an, ngân hàng hay cán bộ hỗ trợ — đều là lừa đảo. Hãy từ chối và báo ngay cho Công an xã, phường.</p>
+    <p>Chỉ thao tác tại điểm hỗ trợ do Công an xã, phường thông báo, hoặc tự làm trên ứng dụng VNeID chính thức.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p><a href="index.html">← Tủ tài liệu số</a> · <a href="ly-lich-tu-phap.html">Hỏi đáp lý lịch tư pháp →</a></p>
+</footer>
+
+<script>
+/* ---------------- dữ liệu ---------------- */
+const IC = {
+  wallet:'<svg width="19" height="19" viewBox="0 0 24 24" fill="none"><rect x="2.5" y="5.5" width="19" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M2.5 10h19" stroke="currentColor" stroke-width="1.8"/></svg>',
+  heart:'<svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7.5-4.6-7.5-10A4.5 4.5 0 0112 8.2 4.5 4.5 0 0119.5 11c0 5.4-7.5 10-7.5 10z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>',
+  bolt:'<svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>',
+  shield:'<svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M12 3l8 3v6c0 5-3.4 8.2-8 9.5C7.4 20.2 4 17 4 12V6l8-3z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>',
+  bag:'<svg width="19" height="19" viewBox="0 0 24 24" fill="none"><rect x="3.5" y="7.5" width="17" height="13" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 7.5V6a3.5 3.5 0 017 0v1.5" stroke="currentColor" stroke-width="1.8"/></svg>',
+  cross:'<svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+  car:'<svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M4 16v3M20 16v3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><rect x="2.5" y="10" width="19" height="6" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M5 10l1.6-4.2A2 2 0 018.5 4.5h7a2 2 0 011.9 1.3L19 10" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>',
+  id:'<svg width="19" height="19" viewBox="0 0 24 24" fill="none"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5" stroke="currentColor" stroke-width="1.8"/><circle cx="8.5" cy="11" r="2.2" stroke="currentColor" stroke-width="1.8"/><path d="M14 9.5h4M14 13h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
+  doc:'<svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M6 2.5h8l4.5 4.5v14.5H6z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M14 2.5V7h4.5M9 12h6M9 16h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
+  home:'<svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M3 10l9-6 9 6v10a1 1 0 01-1 1H4a1 1 0 01-1-1V10z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>',
+  globe:'<svg width="19" height="19" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.6 2.5 15.4 0 18-2.5-2.6-2.5-15.4 0-18z" stroke="currentColor" stroke-width="1.8"/></svg>',
+  scale:'<svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M12 4v16M7 20h10M5 8h14l-3 6H8L5 8z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>',
+  health:'<svg width="19" height="19" viewBox="0 0 24 24" fill="none"><rect x="4.5" y="3" width="15" height="18" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M12 9v6M9 12h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
+  phone:'<svg width="19" height="19" viewBox="0 0 24 24" fill="none"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 18.5h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
+  clock:'<svg width="19" height="19" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5.2l3.2 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>'
+};
+
+const GIAY = [
+ {i:"doc", s:"Giấy<br>khai sinh", t:"Giấy khai sinh",
+  b:["Xuất trình giấy khai sinh điện tử <b>mọi lúc, mọi nơi</b>, thay cho bản giấy khi làm thủ tục hành chính.",
+     "Khỏi mang theo, khỏi photo công chứng, <b>rút ngắn thời gian làm thủ tục</b>.",
+     "Bảo mật thông tin, khỏi lo <b>mất, rách, thất lạc</b> bản gốc."],
+  st:[["Đăng nhập VNeID","Nhập <b>passcode</b> hoặc <b>vân tay / Face ID</b>. Cần tài khoản định danh điện tử <b>mức độ 2</b>."],
+      ["Vào “Ví giấy tờ”","Tại màn hình chính, chọn <b>“Ví giấy tờ”</b>."],
+      ["Mở mục tích hợp","Trong Ví giấy tờ, nhấn <b>“Tích hợp thông tin”</b>. Một số phiên bản ghi là <b>“Tích hợp giấy tờ”</b> → <b>“Tạo mới yêu cầu”</b> — cùng một chức năng."],
+      ["Chọn “Giấy khai sinh”","Trong danh sách loại thông tin, chọn <b>“Giấy khai sinh”</b>."],
+      ["Xác nhận và chia sẻ","<b>Không phải nhập tay, không phải chụp ảnh giấy</b> — hệ thống lấy sẵn từ dữ liệu hộ tịch điện tử. Bạn chỉ kiểm tra thông tin, tích ô đồng ý rồi nhấn <b>“Đồng ý chia sẻ”</b>. Màn hình báo <b>tích hợp thành công</b> là xong."],
+      ["Chưa thấy giấy khai sinh?","Giấy khai sinh <b>chỉ hiển thị khi dữ liệu đã được số hóa và đồng bộ</b> trong Cơ sở dữ liệu hộ tịch điện tử. Chưa thấy thì liên hệ <b>Công an cấp xã, phường</b> hoặc <b>Phòng Tư pháp</b> để kiểm tra, cập nhật dữ liệu — hoặc ra điểm hỗ trợ của Công an xã, phường."]]},
+
+ {i:"wallet", gold:true, s:"Tài khoản<br>thanh toán", t:"Thông tin Thẻ ngân hàng / Tài khoản thanh toán / Ví điện tử / Tài khoản Tiền di động",
+  ht:"Tài khoản thanh toán / thẻ / ví điện tử",
+  b:["<b>Nên làm đầu tiên.</b> Đây là bước <b>bắt buộc phải làm trước</b> thì mới dùng được tài khoản an sinh xã hội để nhận trợ cấp.",
+     "Tích <b>thẻ ngân hàng, tài khoản thanh toán, ví điện tử hoặc tài khoản tiền di động</b> đều được — không nhất thiết phải là tài khoản ngân hàng.",
+     "<b>Chưa có tài khoản nào?</b> Mang căn cước ra ngân hàng mở tài khoản, hoặc hỏi <b>Công an xã, phường</b> về điểm hỗ trợ có nhân viên ngân hàng mở ngay tại chỗ."],
+  st:[["Mở màn hình chức năng","Đăng nhập VNeID. Tại trang chủ tài khoản định danh điện tử mức 2, nhấn <b>“Ví giấy tờ”</b> → <b>“Tích hợp giấy tờ”</b> → <b>“Tạo mới yêu cầu”</b> → chọn loại thông tin <b>“Thông tin tài khoản”</b>."],
+      ["Nhập thông tin","Chọn <b>Nhà cung cấp</b>; nhập <b>số tài khoản / thẻ / ví</b>; tích vào ô <b>“Tôi xác nhận các thông tin ở trên là đúng”</b>."],
+      ["Gửi yêu cầu","Nhấn <b>“Gửi yêu cầu”</b>. Hệ thống gửi thông tin đi tra cứu; tra cứu thành công sẽ hiển thị kết quả phê duyệt trên ứng dụng VNeID."]]},
+
+ {i:"heart", gold:true, s:"Tài khoản<br>an sinh", t:"Thông tin Tài khoản an sinh xã hội",
+  b:["Tiền trợ cấp, tiền chính sách <b>về thẳng tài khoản</b> — không phải đi lĩnh tiền mặt, không phải xếp hàng, không lo nhận nhầm hay rơi mất.",
+     "Muốn đổi sang tài khoản khác lúc nào cũng được, chọn tài khoản khác rồi làm lại thao tác liên kết.",
+     "<b>Phải làm bước “tài khoản thanh toán” trước</b> thì ở đây mới có tài khoản để chọn."],
+  st:[["Chọn tài khoản liên kết","<b>Cách 1:</b> tại màn hình <b>“Tài khoản thanh toán”</b>, nhấn <b>“Chọn làm tài khoản hưởng an sinh xã hội”</b>.<br><b>Cách 2:</b> nhấn nút tùy chỉnh thông tin → <b>“Liên kết tài khoản hưởng an sinh xã hội”</b>."],
+      ["Xác thực","Xác thực bằng <b>passcode</b> hoặc <b>vân tay / khuôn mặt</b>. Tài khoản vừa chọn sẽ được đánh dấu là <b>“Tài khoản hưởng an sinh xã hội”</b>."]]},
+
+ {i:"phone", s:"Số thuê bao<br>di động", t:"Thông tin Số thuê bao di động",
+  b:["<b>Không xác nhận là bị khóa chiều gọi đi và nhắn tin.</b> Đây chính là việc xác thực SIM chính chủ, bắt buộc từ 15/4/2026.",
+     "Tra ra <b>mọi số đang đứng tên mình</b> ở tất cả nhà mạng. Thấy số lạ ai đó lấy tên bạn đi đăng ký — rất hay bị dùng để lừa đảo — thì <b>từ chối</b> ngay trên ứng dụng.",
+     "<b>Có thể bạn không phải làm gì:</b> số đã dùng để đăng ký VNeID mức 2, hoặc đăng ký bằng thẻ căn cước gắn chip, thì được miễn xác thực lại — trừ khi đổi sang điện thoại mới sau 15/6/2026."],
+  st:[["Mở chức năng","Đăng nhập VNeID. Tại màn hình Trang chủ, khi có thông báo thì nhấn <b>“Truy cập chức năng”</b>."],
+      ["Xác thực","Xác thực bằng <b>passcode</b> hoặc <b>vân tay / khuôn mặt</b>."],
+      ["Vào mục Số điện thoại","Nhấn <b>“Số điện thoại”</b>, màn hình hiện danh sách các yêu cầu đang chờ. Nhấn vào từng yêu cầu để xem chi tiết."],
+      ["Xác nhận từng số","Kiểm tra thông tin rồi chọn <b>“Đang sử dụng số thuê bao”</b> nếu đúng là số của bạn, hoặc <b>“Không sử dụng số thuê bao”</b> nếu không phải. Xong nhấn <b>Quay lại</b>."],
+      ["Kiểm tra lại","Vào <b>“Ví giấy tờ”</b> → <b>“Số điện thoại”</b> để xem danh sách số đã tích hợp thành công."]]},
+
+ {i:"health", s:"Sổ sức khoẻ<br>điện tử", t:"Sổ sức khoẻ điện tử",
+  b:["Đi khám chỉ cần <b>đưa điện thoại thay cho sổ giấy</b>. Thẻ BHYT, lịch sử khám chữa bệnh, phiếu hẹn khám lại, giấy chuyển tuyến trên VNeID <b>có giá trị như bản giấy</b>.",
+     "Bác sĩ xem được <b>tiền sử bệnh và thuốc đã dùng</b> — bạn đỡ phải kể lại từ đầu, đỡ phải làm lại xét nghiệm đã có.",
+     "Cha mẹ, người giám hộ <b>quản lý được sổ của con nhỏ, người già, người khuyết tật</b> không tự dùng điện thoại được."],
+  st:[["Chuẩn bị","Cài VNeID, tài khoản đã xác thực <b>mức độ 2</b>, và đã <b>tích hợp thẻ BHYT</b> (nếu có) thì sổ mới đủ dữ liệu."],
+      ["Mở sổ","Đăng nhập VNeID, vào mục <b>“Hồ sơ sức khoẻ”</b> → <b>“Sổ sức khoẻ điện tử”</b>."],
+      ["Đồng ý điều khoản","Lần đầu dùng, đọc điều khoản và nhấn <b>“Đồng ý sử dụng ứng dụng Sổ sức khoẻ điện tử VNeID”</b>, rồi bổ sung thông tin cá nhân còn thiếu."],
+      ["Cập nhật dữ liệu","Nhấn <b>“Cập nhật dữ liệu”</b> để đồng bộ lịch sử khám chữa bệnh. Dữ liệu một đợt khám lên sổ sau khi cơ sở y tế gửi kết quả, không hiện ngay."],
+      ["Giữ an toàn","<b>Đăng xuất</b> khỏi VNeID trước khi đổi sang điện thoại khác."]]}
+];
+
+/* ---------------- sơ đồ tỏa tròn ---------------- */
+const hub = document.getElementById("hub");
+const spokes = document.getElementById("spokes");
+const detail = document.getElementById("detail");
+const core = document.getElementById("core");
+const coreT = document.getElementById("core-t"), coreS = document.getElementById("core-s");
+const NODES = [];
+
+GIAY.forEach((d,i) => {
+  const a = (-90 + i*(360/GIAY.length)) * Math.PI/180;
+  // bán kính theo % cạnh ô vuông, chừa chỗ cho nhãn
+  const R = 37;
+  const x = 50 + R*Math.cos(a), y = 50 + R*Math.sin(a);
+
+  // nét nối chỉ chạy tới mép vòng tròn biểu tượng, không cắt ngang chữ bên dưới
+  const BUB_UP = 4.8;   // tâm biểu tượng nằm cao hơn tâm nút (nút gồm biểu tượng + nhãn)
+  const BUB_R  = 7.6;   // bán kính vòng tròn biểu tượng, tính theo % cạnh ô
+  const bx = x, by = y - BUB_UP;
+  const dx = bx - 50, dy = by - 50, L = Math.hypot(dx, dy) || 1;
+  const k = Math.max(0, (L - BUB_R)) / L;
+
+  const line = document.createElementNS("http://www.w3.org/2000/svg","line");
+  line.setAttribute("x1","50%"); line.setAttribute("y1","50%");
+  line.setAttribute("x2", (50 + dx*k)+"%"); line.setAttribute("y2", (50 + dy*k)+"%");
+  line.style.setProperty("--i", i);
+  spokes.appendChild(line);
+
+  const b = document.createElement("button");
+  b.type = "button";
+  b.className = "node" + (d.gold ? " key" : "");
+  b.style.left = x+"%"; b.style.top = y+"%";
+  b.style.animationDelay = (240 + i*55) + "ms";
+  b.innerHTML = '<span class="bub">'+IC[d.i]+'</span><em>'+d.s+'</em>';
+  b.setAttribute("aria-label", d.t);
+  b.onclick = () => pick(i);
+  hub.appendChild(b);
+  NODES.push({el:b, line, d});
+});
+
+// độ dài nét vẽ cho hiệu ứng kẻ nối
+requestAnimationFrame(() => {
+  NODES.forEach(n => n.line.style.setProperty("--len", n.line.getTotalLength() || 200));
+});
+
+let picked = -1;
+function pick(i){
+  if(i === picked){           // chạm lại để đóng
+    picked = -1;
+    NODES.forEach(n => { n.el.classList.remove("sel"); n.line.classList.remove("on"); });
+    core.classList.remove("sm");
+    coreT.innerHTML = "VNeID<br>mức 2";
+    coreS.textContent = "Chạm biểu tượng quanh đây";
+    detail.innerHTML = "";
+    return;
+  }
+  const d = GIAY[i];
+  NODES.forEach((n,j) => {
+    n.el.classList.toggle("sel", j === i);
+    n.line.classList.toggle("on", j === i);
+  });
+  picked = i;
+  coreT.innerHTML = d.s;
+  core.classList.toggle("sm", d.s.replace(/<br>/g," ").length > 13);
+  coreS.textContent = d.gold ? "Nên làm trước" : "Tích hợp trên VNeID";
+  let h = '<div class="detail'+(d.gold ? " key" : "")+'"><h3>'+(d.ht || d.t)+'</h3>'
+        + '<div class="sec-h">Tích hợp rồi thì được gì?</div>'
+        + d.b.map(p => "<p>"+p+"</p>").join("");
+  if(d.st && d.st.length){
+    h += '<div class="sec-h">Làm thế nào?</div><ol class="steps mini">'
+       + d.st.map(x => '<li><b>'+x[0]+'</b><span>'+x[1]+'</span></li>').join("")
+       + '</ol>';
+  }
+  detail.innerHTML = h + '</div>';
+  // man hinh hep: dua phan chi tiet vao tam nhin
+  if(window.matchMedia("(max-width: 640px)").matches){
+    requestAnimationFrame(() => detail.scrollIntoView({
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+      block: "start"
+    }));
+  }
+}
+
+/* ---------------- reveal + đếm số ---------------- */
+const io = new IntersectionObserver(es => {
+  for(const e of es){
+    if(!e.isIntersecting) continue;
+    e.target.classList.add("in");
+    io.unobserve(e.target);
+    const num = e.target.querySelector(".n[data-to]");
+    if(num) countUp(num);
+  }
+}, {rootMargin:"0px 0px -8% 0px", threshold:.12});
+
+function countUp(el){
+  const to = +el.dataset.to, suf = el.dataset.suf || "";
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches){ el.textContent = to + suf; return; }
+  const dur = 900, t0 = performance.now();
+  const step = t => {
+    const p = Math.min(1,(t-t0)/dur);
+    el.textContent = Math.round(to * (1 - Math.pow(1-p,3))) + suf;
+    if(p < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
+document.querySelectorAll(".rv").forEach(el => io.observe(el));
+</script>
+</body>
+</html>
